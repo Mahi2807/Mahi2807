@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Mahidar Reddy Pinninti 👋
 
-<!--
-**Mahi2807/Mahi2807** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## QA Engineer
 
-Here are some ideas to get you started:
+QA Engineer focused on **Manual Testing** and test automation with **Playwright**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- Manual Testing
+- Playwright
+- Test Case Design and Execution
+- Functional Testing
+- Regression Testing
+- Bug Reporting
+- Web Application Testing
+
+## Projects
+
+### SauceDemo
+
+A QA testing project for the SauceDemo web application, covering core user flows through manual testing and Playwright automation.
+
+### ShopEase
+
+A QA testing project for ShopEase with **27 test cases** covering key e-commerce functionality.
+
+## Connect with Me
+
+- LinkedIn: [Mahidar Reddy Pinninti](https://www.linkedin.com/in/pinninti-mahidar-reddy-5681a9244/)
+- Portfolio: [View my portfolio](https://muse.ai/s/portfolio-website-dq7q2xexdf53xj/xqJzbXwLSfJVMAc_pXVHgAny1X2kDODe3H20Ijc4744)
