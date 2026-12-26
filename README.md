@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="250" alt="Mahidar Reddy Pinninti" src="https://github.com/user-attachments/assets/8d08382b-adb2-4100-95d0-0308e70985d0" />
+</p>
+
 # Hi, I'm Mahidar Reddy Pinninti 👋
 
 ## QA Engineer
